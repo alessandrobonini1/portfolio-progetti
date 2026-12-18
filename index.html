@@ -12,6 +12,11 @@
     .sottotitolo { color: #444444; margin-top: 0; }
     .scheda { border: 2px solid #5a5a5a; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
     .scheda h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
+    .etichette { list-style: none; padding: 0; margin: 0 0 .75rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+    /* Etichette: testo #0b3d82 su #e6f0fb (circa 9:1), testo #1a1a1a su #eeeeee (circa 15:1); stato scritto a parole, non solo colore */
+    .etichetta { font-size: .875rem; font-weight: 600; padding: .15rem .6rem; border-radius: 999px; border: 2px solid; }
+    .etichetta.pubblico { background: #e6f0fb; color: #0b3d82; border-color: #0b3d82; }
+    .etichetta.privato { background: #eeeeee; color: #1a1a1a; border-color: #5a5a5a; }
     a { color: #0b4fa8; text-decoration: underline; }
     a:focus-visible { outline: 3px solid #1a1a1a; outline-offset: 3px; }
   </style>
@@ -23,8 +28,13 @@
 
     <section class="scheda">
       <h2>Gestionale Hotel</h2>
+      <ul class="etichette" aria-label="Stato del progetto">
+        <li class="etichetta pubblico">Sito: pubblico</li>
+        <li class="etichetta privato">Codice sorgente: privato</li>
+      </ul>
       <p>Applicazione web per la gestione di un hotel: un unico posto dove tenere sotto controllo l'attività quotidiana della struttura.</p>
       <p><a href="https://gestionale.hotelonweb.it/" target="_blank" rel="noopener noreferrer">Apri il gestionale (si apre in una nuova scheda)</a></p>
+      <p class="sottotitolo">Il codice sorgente non è consultabile pubblicamente.</p>
     </section>
   </main>
 </body>
